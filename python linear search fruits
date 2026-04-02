@@ -1,0 +1,11 @@
+found = False
+fruits = ["banana", "apple", "orange", "pear", "grape", "pineapple"]
+looking_for = input("what word would you like")
+for fruit in fruits:
+  if fruit == looking_for:
+    found = True
+if found == True:
+  print("True")
+else:
+  print("False")
+  
